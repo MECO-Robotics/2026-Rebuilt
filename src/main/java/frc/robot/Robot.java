@@ -2,12 +2,14 @@ package frc.robot;
 
 import com.revrobotics.util.StatusLogger;
 
+import edu.wpi.first.networktables.NetworkTableInstance;
 import edu.wpi.first.wpilibj.Threads;
 import edu.wpi.first.wpilibj2.command.Command;
 import edu.wpi.first.wpilibj2.command.CommandScheduler;
 import frc.robot.constants.BuildConstants;
 import frc.robot.constants.Constants;
 import frc.robot.simulation.RobotSimulation;
+import frc.robot.util.IitsecDisplay;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import org.littletonrobotics.junction.LogFileUtil;
@@ -28,6 +30,7 @@ import org.littletonrobotics.urcl.URCL;
 public class Robot extends LoggedRobot {
 	private Command autonomousCommand;
 	private RobotContainer robotContainer;
+	private final IitsecDisplay iitsecDisplay = new IitsecDisplay(NetworkTableInstance.getDefault());
 
 	public Robot() {
 		RobotSimulation.configureArenaOverride(Constants.currentMode);
@@ -94,6 +97,12 @@ public class Robot extends LoggedRobot {
 		// Instantiate our RobotContainer. This will perform all our button bindings,
 		// and put our autonomous chooser on the dashboard.
 		robotContainer = new RobotContainer();
+		NetworkTableInstance.getDefault().getEntry("/SmartDashboard/IITSEC/Environment").setString(
+				switch (Constants.currentMode) {
+					case REAL -> "REAL ROBOT | Hardware feedback";
+					case SIM -> "SIMULATION | Model-generated feedback";
+					case REPLAY -> "LOG REPLAY | Recorded feedback";
+				});
 	}
 
 	/** This function is called periodically during all modes. */
@@ -119,6 +128,7 @@ public class Robot extends LoggedRobot {
 
 		// Update dashboard outputs
 		robotContainer.updateDashboardOutputs();
+		iitsecDisplay.periodic();
 
 		// Return to non-RT thread priority (do not modify the first argument)
 		Threads.setCurrentThreadPriority(false, 10);

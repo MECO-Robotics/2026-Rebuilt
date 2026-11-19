@@ -1,0 +1,925 @@
+{
+  "version": 1.0,
+  "grid_size": 64,
+  "tabs": [
+    {
+      "name": "IITSEC Technical Demo",
+      "grid_layout": {
+        "layouts": [],
+        "containers": [
+          {
+            "title": "REMY | Data source",
+            "x": 0.0,
+            "y": 0.0,
+            "width": 640.0,
+            "height": 64.0,
+            "type": "Large Text Display",
+            "properties": {
+              "topic": "/SmartDashboard/IITSEC/Environment",
+              "period": 0.1,
+              "data_type": "string"
+            }
+          },
+          {
+            "title": "Feed requested (not fuel detection)",
+            "x": 640.0,
+            "y": 0.0,
+            "width": 320.0,
+            "height": 64.0,
+            "type": "Boolean Box",
+            "properties": {
+              "topic": "/SmartDashboard/Shooter/Feeding",
+              "period": 0.1,
+              "data_type": "boolean",
+              "true_color": 4283215696,
+              "false_color": 4281545523,
+              "true_icon": "None",
+              "false_icon": "None"
+            }
+          },
+          {
+            "title": "Vision localization ready",
+            "x": 960.0,
+            "y": 0.0,
+            "width": 320.0,
+            "height": 64.0,
+            "type": "Boolean Box",
+            "properties": {
+              "topic": "/AdvantageKit/RealOutputs/Vision/PoseReady",
+              "period": 0.1,
+              "data_type": "boolean",
+              "true_color": 4283215696,
+              "false_color": 4281545523,
+              "true_icon": "None",
+              "false_icon": "None"
+            }
+          },
+          {
+            "title": "Flywheel setpoint \u2014 RPS",
+            "x": 0.0,
+            "y": 64.0,
+            "width": 320.0,
+            "height": 128.0,
+            "type": "Large Text Display",
+            "properties": {
+              "topic": "/SmartDashboard/IITSEC/Display/ShooterFlywheel/DesiredVelocity",
+              "period": 0.1,
+              "data_type": "string"
+            }
+          },
+          {
+            "title": "Flywheel feedback \u2014 RPS",
+            "x": 320.0,
+            "y": 64.0,
+            "width": 320.0,
+            "height": 128.0,
+            "type": "Large Text Display",
+            "properties": {
+              "topic": "/SmartDashboard/IITSEC/Display/ShooterFlywheel/Velocity",
+              "period": 0.1,
+              "data_type": "string"
+            }
+          },
+          {
+            "title": "Robot field pose \u2014 ESTIMATE",
+            "x": 640.0,
+            "y": 64.0,
+            "width": 640.0,
+            "height": 256.0,
+            "type": "Field",
+            "properties": {
+              "topic": "/Pose",
+              "period": 0.05,
+              "field_game": "Rebuilt",
+              "robot_width": 0.82,
+              "robot_length": 1.0,
+              "show_other_objects": false,
+              "show_trajectories": false,
+              "field_rotation": 0.0,
+              "robot_color": 4283215696,
+              "trajectory_color": 4294967295,
+              "show_robot_outside_widget": true
+            }
+          },
+          {
+            "title": "Setpoint history \u2014 RPS",
+            "x": 0.0,
+            "y": 192.0,
+            "width": 320.0,
+            "height": 128.0,
+            "type": "Graph",
+            "properties": {
+              "topic": "/AdvantageKit/ShooterFlywheel/DesiredVelocity",
+              "period": 0.1,
+              "data_type": "double",
+              "time_displayed": 10.0,
+              "min_value": 0.0,
+              "max_value": 60.0,
+              "color": 4278238420,
+              "line_width": 2.0
+            }
+          },
+          {
+            "title": "Feedback history \u2014 RPS",
+            "x": 320.0,
+            "y": 192.0,
+            "width": 320.0,
+            "height": 128.0,
+            "type": "Graph",
+            "properties": {
+              "topic": "/AdvantageKit/ShooterFlywheel/Velocity",
+              "period": 0.1,
+              "data_type": "double",
+              "time_displayed": 10.0,
+              "min_value": 0.0,
+              "max_value": 60.0,
+              "color": 4283215696,
+              "line_width": 2.0
+            }
+          },
+          {
+            "title": "Rack setpoint \u2014 m",
+            "x": 0.0,
+            "y": 320.0,
+            "width": 320.0,
+            "height": 128.0,
+            "type": "Large Text Display",
+            "properties": {
+              "topic": "/SmartDashboard/IITSEC/Display/IntakeRack/GoalPosition",
+              "period": 0.1,
+              "data_type": "string"
+            }
+          },
+          {
+            "title": "Rack feedback \u2014 m",
+            "x": 320.0,
+            "y": 320.0,
+            "width": 320.0,
+            "height": 128.0,
+            "type": "Large Text Display",
+            "properties": {
+              "topic": "/SmartDashboard/IITSEC/Display/IntakeRack/OutputPosition",
+              "period": 0.1,
+              "data_type": "string"
+            }
+          },
+          {
+            "title": "Pose [x m, y m, yaw deg]",
+            "x": 640.0,
+            "y": 320.0,
+            "width": 320.0,
+            "height": 128.0,
+            "type": "Large Text Display",
+            "properties": {
+              "topic": "/SmartDashboard/IITSEC/Display/Pose/Robot",
+              "period": 0.1,
+              "data_type": "string"
+            }
+          },
+          {
+            "title": "Last absolute correction age \u2014 s",
+            "x": 960.0,
+            "y": 320.0,
+            "width": 320.0,
+            "height": 128.0,
+            "type": "Large Text Display",
+            "properties": {
+              "topic": "/SmartDashboard/IITSEC/Display/Vision/LastAbsoluteCorrectionAgeSeconds",
+              "period": 0.1,
+              "data_type": "string"
+            }
+          },
+          {
+            "title": "Hood setpoint \u2014 rotations",
+            "x": 0.0,
+            "y": 448.0,
+            "width": 320.0,
+            "height": 128.0,
+            "type": "Large Text Display",
+            "properties": {
+              "topic": "/SmartDashboard/IITSEC/Display/Hood/GoalPosition",
+              "period": 0.1,
+              "data_type": "string"
+            }
+          },
+          {
+            "title": "Hood feedback \u2014 rotations",
+            "x": 320.0,
+            "y": 448.0,
+            "width": 320.0,
+            "height": 128.0,
+            "type": "Large Text Display",
+            "properties": {
+              "topic": "/SmartDashboard/IITSEC/Display/Hood/OutputPosition",
+              "period": 0.1,
+              "data_type": "string"
+            }
+          },
+          {
+            "title": "Bottom indexer feedback \u2014 RPS",
+            "x": 640.0,
+            "y": 448.0,
+            "width": 320.0,
+            "height": 128.0,
+            "type": "Large Text Display",
+            "properties": {
+              "topic": "/SmartDashboard/IITSEC/Display/BottomIndexer/Velocity",
+              "period": 0.1,
+              "data_type": "string"
+            }
+          },
+          {
+            "title": "Top indexer feedback \u2014 RPS",
+            "x": 960.0,
+            "y": 448.0,
+            "width": 320.0,
+            "height": 128.0,
+            "type": "Large Text Display",
+            "properties": {
+              "topic": "/SmartDashboard/IITSEC/Display/TopIndexer/Velocity",
+              "period": 0.1,
+              "data_type": "string"
+            }
+          },
+          {
+            "title": "RB feed gate \u2014 while held",
+            "x": 0.0,
+            "y": 576.0,
+            "width": 640.0,
+            "height": 64.0,
+            "type": "Large Text Display",
+            "properties": {
+              "topic": "/SmartDashboard/Shooter/FeedBlockedReason",
+              "period": 0.1,
+              "data_type": "string"
+            }
+          },
+          {
+            "title": "Conveyor feedback \u2014 RPS",
+            "x": 640.0,
+            "y": 576.0,
+            "width": 320.0,
+            "height": 64.0,
+            "type": "Large Text Display",
+            "properties": {
+              "topic": "/SmartDashboard/IITSEC/Display/Conveyor/Velocity",
+              "period": 0.1,
+              "data_type": "string"
+            }
+          },
+          {
+            "title": "Flywheel velocity loop active",
+            "x": 960.0,
+            "y": 576.0,
+            "width": 320.0,
+            "height": 64.0,
+            "type": "Boolean Box",
+            "properties": {
+              "topic": "/AdvantageKit/RealOutputs/ShooterFlywheel/VelocityControlActive",
+              "period": 0.1,
+              "data_type": "boolean",
+              "true_color": 4283215696,
+              "false_color": 4281545523,
+              "true_icon": "None",
+              "false_icon": "None"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "IITSEC Operator",
+      "grid_layout": {
+        "layouts": [],
+        "containers": [
+          {
+            "title": "Feeding REQUESTED",
+            "x": 0.0,
+            "y": 0.0,
+            "width": 320.0,
+            "height": 128.0,
+            "type": "Boolean Box",
+            "properties": {
+              "topic": "/SmartDashboard/Shooter/Feeding",
+              "period": 0.1,
+              "data_type": "boolean",
+              "true_color": 4283215696,
+              "false_color": 4281545523,
+              "true_icon": "None",
+              "false_icon": "None"
+            }
+          },
+          {
+            "title": "Flywheel velocity control",
+            "x": 320.0,
+            "y": 0.0,
+            "width": 320.0,
+            "height": 128.0,
+            "type": "Boolean Box",
+            "properties": {
+              "topic": "/AdvantageKit/RealOutputs/ShooterFlywheel/VelocityControlActive",
+              "period": 0.1,
+              "data_type": "boolean",
+              "true_color": 4283215696,
+              "false_color": 4281545523,
+              "true_icon": "None",
+              "false_icon": "None"
+            }
+          },
+          {
+            "title": "Flywheel target \u2014 RPS",
+            "x": 640.0,
+            "y": 0.0,
+            "width": 320.0,
+            "height": 128.0,
+            "type": "Large Text Display",
+            "properties": {
+              "topic": "/SmartDashboard/IITSEC/Display/ShooterFlywheel/DesiredVelocity",
+              "period": 0.1,
+              "data_type": "string"
+            }
+          },
+          {
+            "title": "Flywheel measured \u2014 RPS",
+            "x": 960.0,
+            "y": 0.0,
+            "width": 320.0,
+            "height": 128.0,
+            "type": "Large Text Display",
+            "properties": {
+              "topic": "/SmartDashboard/IITSEC/Display/ShooterFlywheel/Velocity",
+              "period": 0.1,
+              "data_type": "string"
+            }
+          },
+          {
+            "title": "RB blocked reason \u2014 while held",
+            "x": 0.0,
+            "y": 128.0,
+            "width": 640.0,
+            "height": 128.0,
+            "type": "Large Text Display",
+            "properties": {
+              "topic": "/SmartDashboard/Shooter/FeedBlockedReason",
+              "period": 0.1,
+              "data_type": "string"
+            }
+          },
+          {
+            "title": "Intake rack \u2014 metres",
+            "x": 640.0,
+            "y": 128.0,
+            "width": 320.0,
+            "height": 128.0,
+            "type": "Large Text Display",
+            "properties": {
+              "topic": "/SmartDashboard/IITSEC/Display/IntakeRack/OutputPosition",
+              "period": 0.1,
+              "data_type": "string"
+            }
+          },
+          {
+            "title": "Hood \u2014 rotations",
+            "x": 960.0,
+            "y": 128.0,
+            "width": 320.0,
+            "height": 128.0,
+            "type": "Large Text Display",
+            "properties": {
+              "topic": "/SmartDashboard/IITSEC/Display/Hood/OutputPosition",
+              "period": 0.1,
+              "data_type": "string"
+            }
+          },
+          {
+            "title": "Flywheel target \u2014 RPS",
+            "x": 0.0,
+            "y": 256.0,
+            "width": 640.0,
+            "height": 256.0,
+            "type": "Graph",
+            "properties": {
+              "topic": "/AdvantageKit/ShooterFlywheel/DesiredVelocity",
+              "period": 0.1,
+              "data_type": "double",
+              "time_displayed": 10.0,
+              "min_value": 0.0,
+              "max_value": 60.0,
+              "color": 4278238420,
+              "line_width": 2.0
+            }
+          },
+          {
+            "title": "Flywheel measured \u2014 RPS",
+            "x": 640.0,
+            "y": 256.0,
+            "width": 640.0,
+            "height": 256.0,
+            "type": "Graph",
+            "properties": {
+              "topic": "/AdvantageKit/ShooterFlywheel/Velocity",
+              "period": 0.1,
+              "data_type": "double",
+              "time_displayed": 10.0,
+              "min_value": 0.0,
+              "max_value": 60.0,
+              "color": 4278238420,
+              "line_width": 2.0
+            }
+          },
+          {
+            "title": "Conveyor request \u2014 V",
+            "x": 0.0,
+            "y": 512.0,
+            "width": 320.0,
+            "height": 128.0,
+            "type": "Large Text Display",
+            "properties": {
+              "topic": "/SmartDashboard/IITSEC/Display/Conveyor/CommandedVoltage",
+              "period": 0.1,
+              "data_type": "string"
+            }
+          },
+          {
+            "title": "Bottom indexer request \u2014 V",
+            "x": 320.0,
+            "y": 512.0,
+            "width": 320.0,
+            "height": 128.0,
+            "type": "Large Text Display",
+            "properties": {
+              "topic": "/SmartDashboard/IITSEC/Display/BottomIndexer/CommandedVoltage",
+              "period": 0.1,
+              "data_type": "string"
+            }
+          },
+          {
+            "title": "Top indexer request \u2014 V",
+            "x": 640.0,
+            "y": 512.0,
+            "width": 320.0,
+            "height": 128.0,
+            "type": "Large Text Display",
+            "properties": {
+              "topic": "/SmartDashboard/IITSEC/Display/TopIndexer/CommandedVoltage",
+              "period": 0.1,
+              "data_type": "string"
+            }
+          },
+          {
+            "title": "Intake roller request \u2014 V",
+            "x": 960.0,
+            "y": 512.0,
+            "width": 320.0,
+            "height": 128.0,
+            "type": "Large Text Display",
+            "properties": {
+              "topic": "/SmartDashboard/IITSEC/Display/IntakeRoller/CommandedVoltage",
+              "period": 0.1,
+              "data_type": "string"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "IITSEC Auto",
+      "grid_layout": {
+        "layouts": [],
+        "containers": [
+          {
+            "title": "Auto selection \u2014 select while disabled",
+            "x": 0.0,
+            "y": 0.0,
+            "width": 640.0,
+            "height": 128.0,
+            "type": "Dropdown Chooser",
+            "properties": {
+              "topic": "/SmartDashboard/Auto Choices",
+              "period": 0.1,
+              "sort_options": false
+            }
+          },
+          {
+            "title": "Feeding REQUESTED",
+            "x": 640.0,
+            "y": 0.0,
+            "width": 320.0,
+            "height": 128.0,
+            "type": "Boolean Box",
+            "properties": {
+              "topic": "/SmartDashboard/Shooter/Feeding",
+              "period": 0.1,
+              "data_type": "boolean",
+              "true_color": 4283215696,
+              "false_color": 4281545523,
+              "true_icon": "None",
+              "false_icon": "None"
+            }
+          },
+          {
+            "title": "Vision pose ready",
+            "x": 960.0,
+            "y": 0.0,
+            "width": 320.0,
+            "height": 128.0,
+            "type": "Boolean Box",
+            "properties": {
+              "topic": "/AdvantageKit/RealOutputs/Vision/PoseReady",
+              "period": 0.1,
+              "data_type": "boolean",
+              "true_color": 4283215696,
+              "false_color": 4281545523,
+              "true_icon": "None",
+              "false_icon": "None"
+            }
+          },
+          {
+            "title": "Estimated FIELD pose \u2014 verify before auto",
+            "x": 0.0,
+            "y": 128.0,
+            "width": 640.0,
+            "height": 384.0,
+            "type": "Field",
+            "properties": {
+              "topic": "/Pose",
+              "period": 0.05,
+              "field_game": "Rebuilt",
+              "robot_width": 0.82,
+              "robot_length": 1.0,
+              "show_other_objects": false,
+              "show_trajectories": false,
+              "field_rotation": 0.0,
+              "robot_color": 4283215696,
+              "trajectory_color": 4294967295,
+              "show_robot_outside_widget": true
+            }
+          },
+          {
+            "title": "Auto readiness \u2014 last reported",
+            "x": 640.0,
+            "y": 128.0,
+            "width": 640.0,
+            "height": 128.0,
+            "type": "Large Text Display",
+            "properties": {
+              "topic": "/SmartDashboard/Shooter/Readiness",
+              "period": 0.1,
+              "data_type": "string"
+            }
+          },
+          {
+            "title": "Flywheel target \u2014 RPS",
+            "x": 640.0,
+            "y": 256.0,
+            "width": 320.0,
+            "height": 128.0,
+            "type": "Large Text Display",
+            "properties": {
+              "topic": "/SmartDashboard/IITSEC/Display/ShooterFlywheel/DesiredVelocity",
+              "period": 0.1,
+              "data_type": "string"
+            }
+          },
+          {
+            "title": "Flywheel measured \u2014 RPS",
+            "x": 960.0,
+            "y": 256.0,
+            "width": 320.0,
+            "height": 128.0,
+            "type": "Large Text Display",
+            "properties": {
+              "topic": "/SmartDashboard/IITSEC/Display/ShooterFlywheel/Velocity",
+              "period": 0.1,
+              "data_type": "string"
+            }
+          },
+          {
+            "title": "Hood target \u2014 rotations",
+            "x": 640.0,
+            "y": 384.0,
+            "width": 320.0,
+            "height": 128.0,
+            "type": "Large Text Display",
+            "properties": {
+              "topic": "/SmartDashboard/IITSEC/Display/Hood/GoalPosition",
+              "period": 0.1,
+              "data_type": "string"
+            }
+          },
+          {
+            "title": "Hood measured \u2014 rotations",
+            "x": 960.0,
+            "y": 384.0,
+            "width": 320.0,
+            "height": 128.0,
+            "type": "Large Text Display",
+            "properties": {
+              "topic": "/SmartDashboard/IITSEC/Display/Hood/OutputPosition",
+              "period": 0.1,
+              "data_type": "string"
+            }
+          },
+          {
+            "title": "Pose [x m, y m, heading deg]",
+            "x": 0.0,
+            "y": 512.0,
+            "width": 640.0,
+            "height": 128.0,
+            "type": "Large Text Display",
+            "properties": {
+              "topic": "/SmartDashboard/IITSEC/Display/Pose/Robot",
+              "period": 0.1,
+              "data_type": "string"
+            }
+          },
+          {
+            "title": "Rack command owner",
+            "x": 640.0,
+            "y": 512.0,
+            "width": 640.0,
+            "height": 128.0,
+            "type": "Large Text Display",
+            "properties": {
+              "topic": "/AdvantageKit/RealOutputs/IntakeRack/CommandOwner",
+              "period": 0.1,
+              "data_type": "string"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "IITSEC Diagnostics",
+      "grid_layout": {
+        "layouts": [],
+        "containers": [
+          {
+            "title": "Flywheel speed \u2014 RPS",
+            "x": 0.0,
+            "y": 0.0,
+            "width": 320.0,
+            "height": 128.0,
+            "type": "Large Text Display",
+            "properties": {
+              "topic": "/SmartDashboard/IITSEC/Display/ShooterFlywheel/Velocity",
+              "period": 0.1,
+              "data_type": "string"
+            }
+          },
+          {
+            "title": "Flywheel request \u2014 V",
+            "x": 0.0,
+            "y": 128.0,
+            "width": 320.0,
+            "height": 128.0,
+            "type": "Large Text Display",
+            "properties": {
+              "topic": "/SmartDashboard/IITSEC/Display/ShooterFlywheel/CommandedVoltage",
+              "period": 0.1,
+              "data_type": "string"
+            }
+          },
+          {
+            "title": "Flywheel motor volts",
+            "x": 0.0,
+            "y": 256.0,
+            "width": 320.0,
+            "height": 128.0,
+            "type": "Large Text Display",
+            "properties": {
+              "topic": "/SmartDashboard/IITSEC/Display/ShooterFlywheel/MotorVoltages",
+              "period": 0.1,
+              "data_type": "string"
+            }
+          },
+          {
+            "title": "Flywheel motor current \u2014 A",
+            "x": 0.0,
+            "y": 384.0,
+            "width": 320.0,
+            "height": 128.0,
+            "type": "Large Text Display",
+            "properties": {
+              "topic": "/SmartDashboard/IITSEC/Display/ShooterFlywheel/MotorCurrents",
+              "period": 0.1,
+              "data_type": "string"
+            }
+          },
+          {
+            "title": "Flywheel controller connected",
+            "x": 0.0,
+            "y": 512.0,
+            "width": 320.0,
+            "height": 128.0,
+            "type": "Text Display",
+            "properties": {
+              "topic": "/AdvantageKit/ShooterFlywheel/MotorsConnected",
+              "period": 0.1,
+              "data_type": "boolean[]",
+              "show_submit_button": true
+            }
+          },
+          {
+            "title": "Bottom indexer speed \u2014 RPS",
+            "x": 320.0,
+            "y": 0.0,
+            "width": 320.0,
+            "height": 128.0,
+            "type": "Large Text Display",
+            "properties": {
+              "topic": "/SmartDashboard/IITSEC/Display/BottomIndexer/Velocity",
+              "period": 0.1,
+              "data_type": "string"
+            }
+          },
+          {
+            "title": "Bottom indexer request \u2014 V",
+            "x": 320.0,
+            "y": 128.0,
+            "width": 320.0,
+            "height": 128.0,
+            "type": "Large Text Display",
+            "properties": {
+              "topic": "/SmartDashboard/IITSEC/Display/BottomIndexer/CommandedVoltage",
+              "period": 0.1,
+              "data_type": "string"
+            }
+          },
+          {
+            "title": "Bottom indexer motor volts",
+            "x": 320.0,
+            "y": 256.0,
+            "width": 320.0,
+            "height": 128.0,
+            "type": "Large Text Display",
+            "properties": {
+              "topic": "/SmartDashboard/IITSEC/Display/BottomIndexer/MotorVoltages",
+              "period": 0.1,
+              "data_type": "string"
+            }
+          },
+          {
+            "title": "Bottom indexer motor current \u2014 A",
+            "x": 320.0,
+            "y": 384.0,
+            "width": 320.0,
+            "height": 128.0,
+            "type": "Large Text Display",
+            "properties": {
+              "topic": "/SmartDashboard/IITSEC/Display/BottomIndexer/MotorCurrents",
+              "period": 0.1,
+              "data_type": "string"
+            }
+          },
+          {
+            "title": "Bottom indexer controller connected",
+            "x": 320.0,
+            "y": 512.0,
+            "width": 320.0,
+            "height": 128.0,
+            "type": "Text Display",
+            "properties": {
+              "topic": "/AdvantageKit/BottomIndexer/MotorsConnected",
+              "period": 0.1,
+              "data_type": "boolean[]",
+              "show_submit_button": true
+            }
+          },
+          {
+            "title": "Top indexer speed \u2014 RPS",
+            "x": 640.0,
+            "y": 0.0,
+            "width": 320.0,
+            "height": 128.0,
+            "type": "Large Text Display",
+            "properties": {
+              "topic": "/SmartDashboard/IITSEC/Display/TopIndexer/Velocity",
+              "period": 0.1,
+              "data_type": "string"
+            }
+          },
+          {
+            "title": "Top indexer request \u2014 V",
+            "x": 640.0,
+            "y": 128.0,
+            "width": 320.0,
+            "height": 128.0,
+            "type": "Large Text Display",
+            "properties": {
+              "topic": "/SmartDashboard/IITSEC/Display/TopIndexer/CommandedVoltage",
+              "period": 0.1,
+              "data_type": "string"
+            }
+          },
+          {
+            "title": "Top indexer volts \u2014 estimate",
+            "x": 640.0,
+            "y": 256.0,
+            "width": 320.0,
+            "height": 128.0,
+            "type": "Large Text Display",
+            "properties": {
+              "topic": "/SmartDashboard/IITSEC/Display/TopIndexer/MotorVoltages",
+              "period": 0.1,
+              "data_type": "string"
+            }
+          },
+          {
+            "title": "Top indexer motor current \u2014 A",
+            "x": 640.0,
+            "y": 384.0,
+            "width": 320.0,
+            "height": 128.0,
+            "type": "Large Text Display",
+            "properties": {
+              "topic": "/SmartDashboard/IITSEC/Display/TopIndexer/MotorCurrents",
+              "period": 0.1,
+              "data_type": "string"
+            }
+          },
+          {
+            "title": "Top indexer controller connected",
+            "x": 640.0,
+            "y": 512.0,
+            "width": 320.0,
+            "height": 128.0,
+            "type": "Text Display",
+            "properties": {
+              "topic": "/AdvantageKit/TopIndexer/MotorsConnected",
+              "period": 0.1,
+              "data_type": "boolean[]",
+              "show_submit_button": true
+            }
+          },
+          {
+            "title": "Conveyor speed \u2014 RPS",
+            "x": 960.0,
+            "y": 0.0,
+            "width": 320.0,
+            "height": 128.0,
+            "type": "Large Text Display",
+            "properties": {
+              "topic": "/SmartDashboard/IITSEC/Display/Conveyor/Velocity",
+              "period": 0.1,
+              "data_type": "string"
+            }
+          },
+          {
+            "title": "Conveyor request \u2014 V",
+            "x": 960.0,
+            "y": 128.0,
+            "width": 320.0,
+            "height": 128.0,
+            "type": "Large Text Display",
+            "properties": {
+              "topic": "/SmartDashboard/IITSEC/Display/Conveyor/CommandedVoltage",
+              "period": 0.1,
+              "data_type": "string"
+            }
+          },
+          {
+            "title": "Conveyor volts \u2014 estimate",
+            "x": 960.0,
+            "y": 256.0,
+            "width": 320.0,
+            "height": 128.0,
+            "type": "Large Text Display",
+            "properties": {
+              "topic": "/SmartDashboard/IITSEC/Display/Conveyor/MotorVoltages",
+              "period": 0.1,
+              "data_type": "string"
+            }
+          },
+          {
+            "title": "Conveyor motor current \u2014 A",
+            "x": 960.0,
+            "y": 384.0,
+            "width": 320.0,
+            "height": 128.0,
+            "type": "Large Text Display",
+            "properties": {
+              "topic": "/SmartDashboard/IITSEC/Display/Conveyor/MotorCurrents",
+              "period": 0.1,
+              "data_type": "string"
+            }
+          },
+          {
+            "title": "Conveyor controller connected",
+            "x": 960.0,
+            "y": 512.0,
+            "width": 320.0,
+            "height": 128.0,
+            "type": "Text Display",
+            "properties": {
+              "topic": "/AdvantageKit/Conveyor/MotorsConnected",
+              "period": 0.1,
+              "data_type": "boolean[]",
+              "show_submit_button": true
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

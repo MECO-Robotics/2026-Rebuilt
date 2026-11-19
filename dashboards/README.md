@@ -1,4 +1,8 @@
-# Remy Elastic testing layout
+# Remy Elastic dashboards
+
+For the real-robot event layout, open `remy-iitsec.json`. See [IITSEC setup and widget meanings](IITSEC.md).
+
+## Simulation testing layout
 
 Open `remy-sim-testing.json` in Elastic using **File → Open Layout**. If you
 already have a layout you want to keep, export it first using **File → Export
