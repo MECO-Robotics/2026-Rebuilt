@@ -55,7 +55,7 @@
             }
           },
           {
-            "title": "Flywheel setpoint \u2014 RPS",
+            "title": "Flywheel setpoint — RPS",
             "x": 0.0,
             "y": 64.0,
             "width": 320.0,
@@ -68,7 +68,7 @@
             }
           },
           {
-            "title": "Flywheel feedback \u2014 RPS",
+            "title": "Flywheel feedback — RPS",
             "x": 320.0,
             "y": 64.0,
             "width": 320.0,
@@ -81,7 +81,7 @@
             }
           },
           {
-            "title": "Robot field pose \u2014 ESTIMATE",
+            "title": "Robot field pose — ESTIMATE",
             "x": 640.0,
             "y": 64.0,
             "width": 640.0,
@@ -102,7 +102,7 @@
             }
           },
           {
-            "title": "Setpoint history \u2014 RPS",
+            "title": "Setpoint history — RPS",
             "x": 0.0,
             "y": 192.0,
             "width": 320.0,
@@ -120,7 +120,7 @@
             }
           },
           {
-            "title": "Feedback history \u2014 RPS",
+            "title": "Feedback history — RPS",
             "x": 320.0,
             "y": 192.0,
             "width": 320.0,
@@ -138,7 +138,7 @@
             }
           },
           {
-            "title": "Rack setpoint \u2014 m",
+            "title": "Rack setpoint — m",
             "x": 0.0,
             "y": 320.0,
             "width": 320.0,
@@ -151,7 +151,7 @@
             }
           },
           {
-            "title": "Rack feedback \u2014 m",
+            "title": "Rack feedback — m",
             "x": 320.0,
             "y": 320.0,
             "width": 320.0,
@@ -177,7 +177,7 @@
             }
           },
           {
-            "title": "Last absolute correction age \u2014 s",
+            "title": "Last absolute correction age — s",
             "x": 960.0,
             "y": 320.0,
             "width": 320.0,
@@ -190,7 +190,7 @@
             }
           },
           {
-            "title": "Hood setpoint \u2014 rotations",
+            "title": "Hood setpoint — rotations",
             "x": 0.0,
             "y": 448.0,
             "width": 320.0,
@@ -203,7 +203,7 @@
             }
           },
           {
-            "title": "Hood feedback \u2014 rotations",
+            "title": "Hood feedback — rotations",
             "x": 320.0,
             "y": 448.0,
             "width": 320.0,
@@ -216,7 +216,7 @@
             }
           },
           {
-            "title": "Bottom indexer feedback \u2014 RPS",
+            "title": "Bottom indexer feedback — RPS",
             "x": 640.0,
             "y": 448.0,
             "width": 320.0,
@@ -229,7 +229,7 @@
             }
           },
           {
-            "title": "Top indexer feedback \u2014 RPS",
+            "title": "Top indexer feedback — RPS",
             "x": 960.0,
             "y": 448.0,
             "width": 320.0,
@@ -242,7 +242,7 @@
             }
           },
           {
-            "title": "RB feed gate \u2014 while held",
+            "title": "RB feed gate — while held",
             "x": 0.0,
             "y": 576.0,
             "width": 640.0,
@@ -255,7 +255,7 @@
             }
           },
           {
-            "title": "Conveyor feedback \u2014 RPS",
+            "title": "Conveyor feedback — RPS",
             "x": 640.0,
             "y": 576.0,
             "width": 320.0,
@@ -327,7 +327,7 @@
             }
           },
           {
-            "title": "Flywheel target \u2014 RPS",
+            "title": "Flywheel target — RPS",
             "x": 640.0,
             "y": 0.0,
             "width": 320.0,
@@ -340,7 +340,7 @@
             }
           },
           {
-            "title": "Flywheel measured \u2014 RPS",
+            "title": "Flywheel measured — RPS",
             "x": 960.0,
             "y": 0.0,
             "width": 320.0,
@@ -353,7 +353,7 @@
             }
           },
           {
-            "title": "RB blocked reason \u2014 while held",
+            "title": "RB blocked reason — while held",
             "x": 0.0,
             "y": 128.0,
             "width": 640.0,
@@ -366,7 +366,7 @@
             }
           },
           {
-            "title": "Intake rack \u2014 metres",
+            "title": "Intake rack — metres",
             "x": 640.0,
             "y": 128.0,
             "width": 320.0,
@@ -379,7 +379,7 @@
             }
           },
           {
-            "title": "Hood \u2014 rotations",
+            "title": "Hood — rotations",
             "x": 960.0,
             "y": 128.0,
             "width": 320.0,
@@ -392,7 +392,7 @@
             }
           },
           {
-            "title": "Flywheel target \u2014 RPS",
+            "title": "Flywheel target — RPS",
             "x": 0.0,
             "y": 256.0,
             "width": 640.0,
@@ -410,7 +410,7 @@
             }
           },
           {
-            "title": "Flywheel measured \u2014 RPS",
+            "title": "Flywheel measured — RPS",
             "x": 640.0,
             "y": 256.0,
             "width": 640.0,
@@ -428,7 +428,7 @@
             }
           },
           {
-            "title": "Conveyor request \u2014 V",
+            "title": "Conveyor request — V",
             "x": 0.0,
             "y": 512.0,
             "width": 320.0,
@@ -441,7 +441,7 @@
             }
           },
           {
-            "title": "Bottom indexer request \u2014 V",
+            "title": "Bottom indexer request — V",
             "x": 320.0,
             "y": 512.0,
             "width": 320.0,
@@ -454,7 +454,7 @@
             }
           },
           {
-            "title": "Top indexer request \u2014 V",
+            "title": "Top indexer request — V",
             "x": 640.0,
             "y": 512.0,
             "width": 320.0,
@@ -467,7 +467,7 @@
             }
           },
           {
-            "title": "Intake roller request \u2014 V",
+            "title": "Intake roller request — V",
             "x": 960.0,
             "y": 512.0,
             "width": 320.0,
@@ -488,7 +488,7 @@
         "layouts": [],
         "containers": [
           {
-            "title": "Auto selection \u2014 select while disabled",
+            "title": "Auto selection — select while disabled",
             "x": 0.0,
             "y": 0.0,
             "width": 640.0,
@@ -535,7 +535,7 @@
             }
           },
           {
-            "title": "Estimated FIELD pose \u2014 verify before auto",
+            "title": "Estimated FIELD pose — verify before auto",
             "x": 0.0,
             "y": 128.0,
             "width": 640.0,
@@ -556,7 +556,7 @@
             }
           },
           {
-            "title": "Auto readiness \u2014 last reported",
+            "title": "Auto readiness — last reported",
             "x": 640.0,
             "y": 128.0,
             "width": 640.0,
@@ -569,7 +569,7 @@
             }
           },
           {
-            "title": "Flywheel target \u2014 RPS",
+            "title": "Flywheel target — RPS",
             "x": 640.0,
             "y": 256.0,
             "width": 320.0,
@@ -582,7 +582,7 @@
             }
           },
           {
-            "title": "Flywheel measured \u2014 RPS",
+            "title": "Flywheel measured — RPS",
             "x": 960.0,
             "y": 256.0,
             "width": 320.0,
@@ -595,7 +595,7 @@
             }
           },
           {
-            "title": "Hood target \u2014 rotations",
+            "title": "Hood target — rotations",
             "x": 640.0,
             "y": 384.0,
             "width": 320.0,
@@ -608,7 +608,7 @@
             }
           },
           {
-            "title": "Hood measured \u2014 rotations",
+            "title": "Hood measured — rotations",
             "x": 960.0,
             "y": 384.0,
             "width": 320.0,
@@ -655,7 +655,7 @@
         "layouts": [],
         "containers": [
           {
-            "title": "Flywheel speed \u2014 RPS",
+            "title": "Flywheel speed — RPS",
             "x": 0.0,
             "y": 0.0,
             "width": 320.0,
@@ -668,7 +668,7 @@
             }
           },
           {
-            "title": "Flywheel request \u2014 V",
+            "title": "Flywheel request — V",
             "x": 0.0,
             "y": 128.0,
             "width": 320.0,
@@ -694,7 +694,7 @@
             }
           },
           {
-            "title": "Flywheel motor current \u2014 A",
+            "title": "Flywheel motor current — A",
             "x": 0.0,
             "y": 384.0,
             "width": 320.0,
@@ -721,7 +721,7 @@
             }
           },
           {
-            "title": "Bottom indexer speed \u2014 RPS",
+            "title": "Bottom indexer speed — RPS",
             "x": 320.0,
             "y": 0.0,
             "width": 320.0,
@@ -734,7 +734,7 @@
             }
           },
           {
-            "title": "Bottom indexer request \u2014 V",
+            "title": "Bottom indexer request — V",
             "x": 320.0,
             "y": 128.0,
             "width": 320.0,
@@ -760,7 +760,7 @@
             }
           },
           {
-            "title": "Bottom indexer motor current \u2014 A",
+            "title": "Bottom indexer motor current — A",
             "x": 320.0,
             "y": 384.0,
             "width": 320.0,
@@ -787,7 +787,7 @@
             }
           },
           {
-            "title": "Top indexer speed \u2014 RPS",
+            "title": "Top indexer speed — RPS",
             "x": 640.0,
             "y": 0.0,
             "width": 320.0,
@@ -800,7 +800,7 @@
             }
           },
           {
-            "title": "Top indexer request \u2014 V",
+            "title": "Top indexer request — V",
             "x": 640.0,
             "y": 128.0,
             "width": 320.0,
@@ -813,7 +813,7 @@
             }
           },
           {
-            "title": "Top indexer volts \u2014 estimate",
+            "title": "Top indexer volts — estimate",
             "x": 640.0,
             "y": 256.0,
             "width": 320.0,
@@ -826,7 +826,7 @@
             }
           },
           {
-            "title": "Top indexer motor current \u2014 A",
+            "title": "Top indexer motor current — A",
             "x": 640.0,
             "y": 384.0,
             "width": 320.0,
@@ -853,7 +853,7 @@
             }
           },
           {
-            "title": "Conveyor speed \u2014 RPS",
+            "title": "Conveyor speed — RPS",
             "x": 960.0,
             "y": 0.0,
             "width": 320.0,
@@ -866,7 +866,7 @@
             }
           },
           {
-            "title": "Conveyor request \u2014 V",
+            "title": "Conveyor request — V",
             "x": 960.0,
             "y": 128.0,
             "width": 320.0,
@@ -879,7 +879,7 @@
             }
           },
           {
-            "title": "Conveyor volts \u2014 estimate",
+            "title": "Conveyor volts — estimate",
             "x": 960.0,
             "y": 256.0,
             "width": 320.0,
@@ -892,7 +892,7 @@
             }
           },
           {
-            "title": "Conveyor motor current \u2014 A",
+            "title": "Conveyor motor current — A",
             "x": 960.0,
             "y": 384.0,
             "width": 320.0,

@@ -97,11 +97,11 @@ public class Robot extends LoggedRobot {
 		// Instantiate our RobotContainer. This will perform all our button bindings,
 		// and put our autonomous chooser on the dashboard.
 		robotContainer = new RobotContainer();
-		NetworkTableInstance.getDefault().getEntry("/SmartDashboard/IITSEC/Environment").setString(
-				switch (Constants.currentMode) {
-					case REAL -> "REAL ROBOT | Hardware feedback";
-					case SIM -> "SIMULATION | Model-generated feedback";
-					case REPLAY -> "LOG REPLAY | Recorded feedback";
+		NetworkTableInstance.getDefault().getEntry("/SmartDashboard/IITSEC/Environment")
+				.setString(switch (Constants.currentMode) {
+				case REAL -> "REAL ROBOT | Hardware feedback";
+				case SIM -> "SIMULATION | Model-generated feedback";
+				case REPLAY -> "LOG REPLAY | Recorded feedback";
 				});
 	}
 
